@@ -1,0 +1,13 @@
+services:
+    - type: web
+    name: radiopostax-puente
+    env: docker
+    plan: free
+    envVars:
+            - key: YOUTUBE_RTMP
+        value: rtmp://a.rtmp.youtube.com/live2
+            - key: YOUTUBE_KEY
+        sync: false
+            - key: PORT
+        value: 8889
+    healthCheckPath: /health
